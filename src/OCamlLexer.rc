@@ -11,9 +11,10 @@ BEGIN
         BLOCK "040904b0"
         BEGIN
             VALUE "CompanyName",      "Zane Hambly"
-            VALUE "FileDescription",  "OCaml syntax highlighter for Notepad++"
+            VALUE "FileDescription",  "OCaml syntax highlighting, folding and olint diagnostics for Notepad++"
             VALUE "FileVersion",      "1.0.0.0"
             VALUE "InternalName",     "OCamlLexer"
+            VALUE "LegalCopyright",   "Copyright (c) 2026 Zane Hambly. Apache 2.0."
             VALUE "OriginalFilename", "OCamlLexer.dll"
             VALUE "ProductName",      "OCamlLexer"
             VALUE "ProductVersion",   "1.0.0.0"
