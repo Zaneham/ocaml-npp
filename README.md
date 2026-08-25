@@ -21,7 +21,7 @@ Note: This plugin will supersede the current Caml built in language support. Tha
 
 ## Linting
 
-If [`olint`](https://github.com/Zaneham/Olint) is on your `PATH`, the plugin runs it on open and after every save, and draws the results inline:
+[`olint`](https://github.com/Zaneham/Olint) ships in the release zip and sits next to the DLL, so linting works the moment you install. If you built from source instead, put `olint` on your `PATH` and it will be found there. Either way it runs on open and after every save, and draws the results inline:
 
 - **red** squiggle for errors, **orange** for warnings, **steel** for info
 - hover a squiggle to see the rule, message, and hint in a calltip
@@ -43,13 +43,14 @@ Produces `bin/OCamlLexer.dll`. 64-bit Notepad++ only.
 2. Restart Notepad++. The plugin writes `plugins\Config\OCamlLexer.xml` itself on first launch, so there is nothing to copy. Edit it to change the colours through Style Configurator and it will be left alone from then on.
 3. **OCaml** appears in the Language menu; open a `.ml` file.
 
-For linting, make sure `olint` is on your `PATH`.
+Linting needs no extra setup, since `olint` is in the zip. If you built from source, put `olint` on your `PATH`.
 
 ## Not done yet
 
 - Linting runs on open and save, not live as you type.
 - Custom-delimiter `{id|...|}` strings that span lines reset at the line break.
 - Lines over 8 KB are truncated for styling.
+- Completion, types and go-to-def would mean wiring an LSP client to `ocamllsp`. Big maybe, that one is really a separate project rather than something on this list.
 
 ## Licence
 
